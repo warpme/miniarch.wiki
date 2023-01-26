@@ -15,7 +15,7 @@ So - if you are changing kernel config (helpful might be `make menuconfig` in `(
 3. go to `(mm_home)/script/meta/miniarch/`
 4. run `make update-kernel`
 
-steep 4 will build image for board you have in `$(HOME)/.minimyth2/minimyth.conf` file - so good practice is to set your desired board in this file. (alternatively - you can again rebuild image for different board by using `prepare-miniarch-image.sh` script
+steep 4 will build image for board you have in `$(HOME)/.minimyth2/minimyth.conf` file (variable `mm_BOARD_TYPE=`)- so good practice is to set your desired board in this file. (alternatively - you can again rebuild image for different board by using `prepare-miniarch-image.sh` script
 
 happy compiling
 
