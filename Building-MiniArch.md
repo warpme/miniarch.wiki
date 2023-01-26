@@ -8,7 +8,7 @@ There is convenience script - so instead of `make build`, You may run `prepare-m
 
 If you want to play with kernel: config is here: https://github.com/warpme/minimyth2/blob/master/script/kernel/linux-6.1/files/linux-6.1-arm64-armv8.config
 
-So - if you are changing kernel config (helpful might be `make menuconfig` in `kernel-<ver>` dir) - after changes:
+So - if you are changing kernel config (helpful might be `make menuconfig` in `(mm_home)/script/kernel/kernel-<ver>` dir) - after changes:
 
 1. go to `(mm_home)/script/kernel/kernel-<ver>`
 2. run `makesums-all clean`
