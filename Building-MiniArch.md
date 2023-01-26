@@ -1,0 +1,1 @@
+To build MiniArch, pls follow https://github.com/warpme/minimyth2/wiki/Build-Instructions
