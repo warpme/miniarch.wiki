@@ -6,7 +6,7 @@ instead of `minimyth` dir you should go to `miniarch`
 
 There is convenience script - so instead of `make build`, You may run `prepare-miniarch-image.sh` and select desired board
 
-If you wany to  play with kernel: config is here: https://github.com/warpme/minimyth2/blob/master/script/kernel/linux-6.1/files/linux-6.1-arm64-armv8.config
+If you want to play with kernel: config is here: https://github.com/warpme/minimyth2/blob/master/script/kernel/linux-6.1/files/linux-6.1-arm64-armv8.config
 
 So - if you are changing kernel config - after changes:
 
