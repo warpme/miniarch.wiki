@@ -11,7 +11,7 @@ If you want to play with kernel: config is here: https://github.com/warpme/minim
 So - if you are changing kernel config (helpful might be `make menuconfig` in `(mm_home)/script/kernel/kernel-<ver>` dir) - after changes:
 
 1. go to `(mm_home)/script/kernel/kernel-<ver>`
-2. run `makesums-all clean`
+2. run `make makesums-all clean`
 3. go to `(mm_home)/script/meta/miniarch/`
 4. run `make update-kernel`
 
