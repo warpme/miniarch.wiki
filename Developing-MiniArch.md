@@ -5,6 +5,16 @@ Most frequently actions are described here: https://github.com/warpme/minimyth2/
 
 MiniArch related components are in ```~/minimyth2/script/miniarch```
 
+#### Example: rebuilding MiniArch image with changed kernel config
+1. do desired changes in kernel config (helpful might be `make menuconfig` in `(mm_home)/script/kernel/kernel-<ver>` dir)
+2. go to `(mm_home)/script/kernel/kernel-<ver>`
+3. run `make makesums-all clean`
+4. go to `(mm_home)/script/meta/miniarch/`
+5. run `make update-kernel`
+
+steep 4 will build image for board you have in `$(HOME)/.minimyth2/minimyth.conf` file (variable `mm_BOARD_TYPE=`)- so good practice is to set your desired board in this file. (alternatively - you can again rebuild image for different board by using `prepare-miniarch-image.sh` script
+
+
 #### Example: rebuilding MiniArch image with updated kernel
 1. go to ```~/minimyth2/script/kernel/linux-x.y/work/main.d/linux-x.y.z```
 2. do desired changes in kernel code
