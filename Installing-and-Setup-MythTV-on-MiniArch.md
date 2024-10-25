@@ -48,6 +48,10 @@ Start MythTV backenad:
 
 `systemctl status mythbackend`
 
+MythTV will initiate database and this may take few minutes…
+You can query by issuing  `systemctl status mythbackend` and looking for state where logging becomes "silent"
+
+
 # 5.configure backend
 1. In webbrowser type `http://<backend_ip>:6544`
 1. On left click „**Backend Setup**” then top menu „**General**” then set „**Host Address Backend Setup**” and set: 
@@ -56,7 +60,7 @@ Start MythTV backenad:
 1. Press „**Restart Backend**” button at top
 1. Press „**Enable Updates**” button at top 
 1. Select „**Storage Groups**” on top menu
-1. Select „**Storage group videos**”
+1. Select **Create Videos Group**
 1. Press „**Add directory**”
 1. Select `dir` where you have yours video samples
 1. Press „**Save**”
