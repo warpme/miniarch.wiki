@@ -9,9 +9,9 @@ Start terminal and run:
 
 `sudo pacman -S wget`
 
-`wget http://minimyth2.mooo.com/mythtv-base-master.20241020.4e267985-1-aarch64.pkg.tar.xz`
+download current version of mythtv-base from https://github.com/warpme/miniarch
 
-`sudo pacman -U mythtv-base-master.20241020.4e267985-1-aarch64.pkg.tar.xz`
+`sudo pacman -U mythtv-base-master.xxx.yyy.aarch64.pkg.tar.xz`
 
 # 3.init database
 Install MariaDB and setup initial MythTV database
