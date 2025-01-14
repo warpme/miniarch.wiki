@@ -15,7 +15,7 @@ Start terminal and run:
 
 # 3.init database
 Install MariaDB and setup initial MythTV database
-Start terminal and run **as root**:
+Start terminal, login **as root** and execute:
 
 `mariadb-install-db --user=mysql --basedir=/usr --datadir=/var/lib/mysql`
 
@@ -23,15 +23,15 @@ Start terminal and run **as root**:
 
 `systemctl status mariadb`
 
-Stup initial MythTV database
-Start terminal and run **as root**:
+Setup initial MythTV database
+Start terminal, login **as root** and execute:
 
 `mariadb -u root < /usr/share/mythtv/mc.sql`
 
 `mariadb-tzinfo-to-sql /usr/share/zoneinfo | mariadb mysql`
 
 Setup access rights:
-Start terminal and run **as root**:
+Start terminal, login **as root** and execute:
 
 `mariadb -uroot -proot`
 
