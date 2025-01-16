@@ -69,6 +69,8 @@ You can query by issuing  `systemctl status mythbackend` and looking for state w
 # 6.start mythfrontend
 1. in new terminal run:
 
+set pass for user mythv: `passwd mythtv`
+
 `su mythtv`
 
 `mythfrontend.sh`
